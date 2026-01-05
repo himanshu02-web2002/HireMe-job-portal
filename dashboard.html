@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - HireMe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">HireMe</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="resume.html">Resume Builder</a>
+      <a href="career-test.html">Career Test</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="logout-btn" class="btn-outline">Logout</button>
+    </div>
+  </header>
+
+  <section class="section">
+  <h2 class="section-title">My Job Applications</h2>
+  <table class="job-table" id="applicationsTable">
+    <thead>
+      <tr>
+        <th>Job Title</th>
+        <th>Company</th>
+        <th>Location</th>
+        <th>Applied On</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<script src="js/dashboard.js"></script>
+
+
+  <footer class="footer">
+    <p>© 2025 HireMe. All Rights Reserved.</p>
+  </footer>
+  <script src="auth.js"></script>
+</body>
+</html>

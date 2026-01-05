@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Builder - HireMe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">HireMe</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="resume.html" class="active">Resume Builder</a>
+      <a href="career-test.html">Career Test</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-outline">Login</a>
+      <a href="register.html" class="btn-primary small">Sign Up</a>
+    </div>
+  </header>
+
+  <section class="section resume-builder">
+    <div class="resume-form">
+      <h2 class="section-title">Build Your Resume</h2>
+      <form id="resume-form">
+        <label>Full Name</label>
+        <input type="text" id="name" required />
+
+        <label>Email</label>
+        <input type="email" id="email" required />
+
+        <label>Phone</label>
+        <input type="text" id="phone" required />
+
+        <label>Summary</label>
+        <textarea id="summary" rows="3"></textarea>
+
+        <label>Skills (comma separated)</label>
+        <input type="text" id="skills" />
+
+        <label>Experience</label>
+        <textarea id="experience" rows="4"></textarea>
+
+        <label>Education</label>
+        <textarea id="education" rows="3"></textarea>
+
+        <button type="submit" class="btn-primary">Save Resume</button>
+      </form>
+    </div>
+
+    <div class="resume-preview">
+      <h2 class="section-title">Live Preview</h2>
+      <div id="resume-preview-card" class="resume-card">
+        <h3 id="prev-name">Your Name</h3>
+        <p id="prev-email">email@example.com | +91-XXXXXXXXXX</p>
+        <h4>Summary</h4>
+        <p id="prev-summary">Your professional summary will appear here.</p>
+        <h4>Skills</h4>
+        <ul id="prev-skills"></ul>
+        <h4>Experience</h4>
+        <p id="prev-experience"></p>
+        <h4>Education</h4>
+        <p id="prev-education"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 HireMe. All Rights Reserved.</p>
+  </footer>
+
+  <script src="resume.js"></script>
+</body>
+</html>

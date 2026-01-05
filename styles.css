@@ -1,0 +1,171 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+  background: #f4f8ff;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: linear-gradient(90deg, #0d47a1, #2d86df);
+  padding: 16px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.navbar nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 14px;
+  font-weight: 500;
+  position: relative;
+}
+
+.navbar nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background: #ffffff;
+  transition: 0.3s ease;
+}
+
+.navbar nav a:hover::after {
+  width: 100%;
+}
+
+/* ================= BUTTON ================= */
+.btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: #ffffff;
+  color: #0d47a1;
+}
+
+/* ================= SECTION CARD ================= */
+.section {
+  background: #ffffff;
+  margin: 40px auto;
+  width: 90%;
+  max-width: 1100px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #0d47a1;
+  text-align: center;
+}
+
+/* ================= TABLE ================= */
+.job-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.job-table thead {
+  background: #0d47a1;
+  color: #ffffff;
+}
+
+.job-table th,
+.job-table td {
+  padding: 14px 18px;
+  text-align: left;
+}
+
+.job-table th {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.job-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.25s ease;
+}
+
+.job-table tbody tr:nth-child(even) {
+  background: #f1f6ff;
+}
+
+.job-table tbody tr:hover {
+  background: #e3f2fd;
+}
+
+.job-table td {
+  font-size: 15px;
+  color: #374151;
+}
+
+/* ================= EMPTY TABLE ================= */
+.job-table tbody tr td[colspan] {
+  text-align: center;
+  padding: 25px;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  margin-top: auto;
+  background: #0d47a1;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px;
+  font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .section {
+    padding: 20px;
+  }
+
+  .job-table th,
+  .job-table td {
+    padding: 12px;
+    font-size: 14px;
+  }
+}

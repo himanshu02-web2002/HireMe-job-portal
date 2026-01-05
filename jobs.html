@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Jobs - HireMe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">HireMe</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jobs.html" class="active">Jobs</a>
+      <a href="resume.html">Resume Builder</a>
+      <a href="career-test.html">Career Test</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-outline">Login</a>
+      <a href="register.html" class="btn-primary small">Sign Up</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <h2 class="section-title">Latest Jobs</h2>
+    <div class="search-box">
+      <input id="jobs-keyword" type="text" placeholder="Search by role or company" />
+      <input id="jobs-location" type="text" placeholder="Location" />
+      <button id="jobs-search-btn">Search</button>
+    </div>
+    
+
+    <div id="jobs-list" class="jobs-list">
+      <!-- Jobs loaded via JS -->
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 HireMe. All Rights Reserved.</p>
+  </footer>
+
+  <script src="jobs.js"></script>
+</body>
+</html>

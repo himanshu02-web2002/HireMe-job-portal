@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Recommendation Test - HireMe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">HireMe</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="resume.html">Resume Builder</a>
+      <a href="career-test.html" class="active">Career Test</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-outline">Login</a>
+      <a href="register.html" class="btn-primary small">Sign Up</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <h2 class="section-title">Career Recommendation Test</h2>
+    <p class="section-subtitle">Answer a few questions and we’ll suggest suitable career paths.</p>
+
+    <form id="career-form" class="career-form">
+      <label>What kind of tasks do you enjoy the most?</label>
+      <select id="q1">
+        <option value="tech">Solving technical problems</option>
+        <option value="creative">Designing and creating visuals</option>
+        <option value="people">Talking to and helping people</option>
+        <option value="numbers">Working with numbers and data</option>
+      </select>
+
+      <label>What is your strongest skill?</label>
+      <select id="q2">
+        <option value="logic">Logical thinking</option>
+        <option value="communication">Communication</option>
+        <option value="art">Creativity & art</option>
+        <option value="analysis">Data analysis</option>
+      </select>
+
+      <label>What is your preferred work style?</label>
+      <select id="q3">
+        <option value="independent">Working independently</option>
+        <option value="team">Working in a team</option>
+        <option value="leader">Leading people</option>
+      </select>
+
+      <button type="submit" class="btn-primary">Get Recommendations</button>
+    </form>
+
+    <div id="career-result" class="career-result"></div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 HireMe. All Rights Reserved.</p>
+  </footer>
+
+  <script src="career.js"></script>
+</body>
+</html>
